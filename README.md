@@ -53,15 +53,15 @@ At each step, it matches the largest creditor with the largest debtor and transf
 
 ## 📂 Project Files
 
-- 📄 `main3.py` — Core OOP classes, threaded HTTP server, REST endpoints, and embedded web UI
+- 📄 `main.py` — Core OOP classes, threaded HTTP server, REST endpoints, and embedded web UI
 - 🗃️ `splitflow_data.json` — Auto-generated local JSON data store
 
 ---
 
 ## 🚀 How to Run
 
-1. 📥 Place `main3.py` in your project folder and open a terminal in that directory.
-2. ▶️ Run `python main3.py` (no third-party packages required).
+1. 📥 Place `main.py` in your project folder and open a terminal in that directory.
+2. ▶️ Run `python main.py` (no third-party packages required).
 3. 🌐 Open your browser to the local server address (such as `http://127.0.0.1:8000`) to start using the app.
 
 ---
